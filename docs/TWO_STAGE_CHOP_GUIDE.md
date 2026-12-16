@@ -130,7 +130,7 @@ Chop:          X  ← Right! This is the attack onset
 ### Run the Detector
 
 ```bash
-cd /home/home/p/g/n/elixir_tube/youtube_audio_dl
+cd "$(git rev-parse --show-toplevel)"
 
 # Detect chops on highpass filtered file
 elixir find_chops.exs simple_filter/simple_filter_demos/custom_hp_5000hz.wav

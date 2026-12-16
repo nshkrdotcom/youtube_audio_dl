@@ -6,7 +6,8 @@ set(CMAKE_CXX_STANDARD 17)
 # Add JUCE and disable GUI modules
 set(JUCE_BUILD_EXTRAS OFF CACHE BOOL "" FORCE)
 set(JUCE_BUILD_EXAMPLES OFF CACHE BOOL "" FORCE)
-add_subdirectory(/home/home/JUCE ${CMAKE_CURRENT_BINARY_DIR}/JUCE)
+set(JUCE_SOURCE_DIR "$ENV{HOME}/JUCE" CACHE PATH "Path to the JUCE checkout")
+add_subdirectory("${JUCE_SOURCE_DIR}" "${CMAKE_CURRENT_BINARY_DIR}/JUCE")
 
 # Create the CLI application
 juce_add_console_app(AudioFilter
