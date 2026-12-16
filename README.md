@@ -485,7 +485,7 @@ chain.add(std::make_unique<DSP::Butterworth4PoleHighpass>(40, sr))
 
 Filters accessible from Windows Explorer:
 ```
-\\wsl.localhost\Ubuntu\home\home\p\g\n\elixir_tube\youtube_audio_dl\simple_filter_demos
+simple_filter_demos
 ```
 
 #### Documentation

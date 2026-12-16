@@ -132,7 +132,7 @@ HOW TO LISTEN
 ═══════════════════════════════════════════════════════════════
 
 From Windows Explorer:
-  \\wsl.localhost\Ubuntu\home\home\p\g\n\elixir_tube\youtube_audio_dl\simple_filter_demos
+  simple_filter_demos
 
 Recommended listening order:
 
